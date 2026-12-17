@@ -3946,5 +3946,40 @@
         "company": 82
       }
     }
+  },
+  {
+    "id": "cbbb14da0afd",
+    "country": "Singapore",
+    "location": "Singapore",
+    "institution": "NTU CEE",
+    "title": "NTU's career portal",
+    "language": "en",
+    "category": "Academic",
+    "description": "Automatically discovered from this official source. Verify details and availability on the linked posting.",
+    "englishSummary": "",
+    "skills": [
+      "Civil engineering"
+    ],
+    "searchTerms": [],
+    "firstSeen": "2026-12-17",
+    "url": "https://ntu.wd3.myworkdayjobs.com/Careers?q=school%20of%20civil%20and%20environmental%20engineering",
+    "scores": {
+      "academic": {
+        "location": 92,
+        "technical": 64,
+        "skills": 62,
+        "level": 90,
+        "language": 100,
+        "company": 92
+      },
+      "industry": {
+        "location": 92,
+        "technical": 55,
+        "skills": 62,
+        "level": 64,
+        "language": 100,
+        "company": 82
+      }
+    }
   }
 ]
