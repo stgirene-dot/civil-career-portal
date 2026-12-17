@@ -3981,5 +3981,77 @@
         "company": 82
       }
     }
+  },
+  {
+    "id": "43abc0e78102",
+    "country": "Singapore",
+    "location": "Singapore",
+    "institution": "NUS CEE",
+    "title": "Underwater 3D Concrete Printing research project showcased at the Prototypes for Humanity 2026 exhibition during Dubai Future Week",
+    "language": "en",
+    "category": "Academic",
+    "description": "Automatically discovered from this official source. Verify details and availability on the linked posting.",
+    "englishSummary": "",
+    "skills": [
+      "concrete"
+    ],
+    "searchTerms": [
+      "concrete"
+    ],
+    "firstSeen": "2026-12-17",
+    "url": "https://cde.nus.edu.sg/cee/news/74879-2/",
+    "scores": {
+      "academic": {
+        "location": 92,
+        "technical": 69,
+        "skills": 67,
+        "level": 90,
+        "language": 100,
+        "company": 92
+      },
+      "industry": {
+        "location": 92,
+        "technical": 55,
+        "skills": 67,
+        "level": 64,
+        "language": 100,
+        "company": 82
+      }
+    }
+  },
+  {
+    "id": "c44bc767c0e3",
+    "country": "Singapore",
+    "location": "Singapore",
+    "institution": "NUS CEE",
+    "title": "Civil Engineering Undergraduate Students Receive Awards from SCI Young Innovators Award 2026",
+    "language": "en",
+    "category": "Academic",
+    "description": "Automatically discovered from this official source. Verify details and availability on the linked posting.",
+    "englishSummary": "",
+    "skills": [
+      "Civil engineering"
+    ],
+    "searchTerms": [],
+    "firstSeen": "2026-12-17",
+    "url": "https://cde.nus.edu.sg/cee/news/civil-engineering-undergraduate-students-receive-awards-from-sci-young-innovators-award-2026/",
+    "scores": {
+      "academic": {
+        "location": 92,
+        "technical": 64,
+        "skills": 62,
+        "level": 90,
+        "language": 100,
+        "company": 92
+      },
+      "industry": {
+        "location": 92,
+        "technical": 55,
+        "skills": 62,
+        "level": 64,
+        "language": 100,
+        "company": 82
+      }
+    }
   }
 ]
