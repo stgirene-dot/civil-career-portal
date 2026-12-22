@@ -4053,5 +4053,40 @@
         "company": 82
       }
     }
+  },
+  {
+    "id": "8d86c1d08abd",
+    "country": "Singapore",
+    "location": "Singapore",
+    "institution": "NUS CEE",
+    "title": "Best Presentation Award – 37th KKHTCNN Symposium on Civil Engineering",
+    "language": "en",
+    "category": "Academic",
+    "description": "Automatically discovered from this official source. Verify details and availability on the linked posting.",
+    "englishSummary": "",
+    "skills": [
+      "Civil engineering"
+    ],
+    "searchTerms": [],
+    "firstSeen": "2026-12-22",
+    "url": "https://cde.nus.edu.sg/cee/news/best-presentation-award-37th-kkhtcnn-symposium-on-civil-engineering/",
+    "scores": {
+      "academic": {
+        "location": 92,
+        "technical": 64,
+        "skills": 62,
+        "level": 90,
+        "language": 100,
+        "company": 92
+      },
+      "industry": {
+        "location": 92,
+        "technical": 55,
+        "skills": 62,
+        "level": 64,
+        "language": 100,
+        "company": 82
+      }
+    }
   }
 ]
